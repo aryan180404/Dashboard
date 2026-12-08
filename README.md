@@ -1,8 +1,8 @@
 # Sales & Customer Dashboards
 
-This repository contains a packaged Tableau workbook: `Sales & Customer Dashboards.twbx`. The workbook includes dashboards and packaged data (Hyper file) used to analyze sales and customer metrics.
+This repository contains a packaged Tableau workbook: `Sales  Dashboards.twbx`. The workbook includes dashboards and packaged data (Hyper file) used to analyze sales and customer metrics.
 
-> File: Sales & Customer Dashboards.twbx  
+> File: Sales  Dashboards.twbx  
 > Repo: aryan180404/Dashboard  
 > Commit OID (reference): 06d79db979b95dfc047a00e4960937cff630da41
 
@@ -10,7 +10,7 @@ This repository contains a packaged Tableau workbook: `Sales & Customer Dashboar
 
 ## Overview
 
-`Sales & Customer Dashboards.twbx` is a Tableau Packaged Workbook (.twbx). A .twbx bundles the Tableau workbook (.twb) together with its data sources (for example `.hyper` files), images, and custom shapes into a single ZIP-like package so the workbook can be opened and viewed even when the original data connection is not available.
+`Sales  Dashboards.twbx` is a Tableau Packaged Workbook (.twbx). A .twbx bundles the Tableau workbook (.twb) together with its data sources (for example `.hyper` files), images, and custom shapes into a single ZIP-like package so the workbook can be opened and viewed even when the original data connection is not available.
 
 Typical contents:
 - Tableau workbook (.twb) with dashboard definitions and visualizations
